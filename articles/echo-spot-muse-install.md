@@ -63,6 +63,8 @@ published: false
 6. STEP 6：Muse アプリとペアリングする
 7. STEP 7：初期設定の仕上げと動作確認
 
+> AIエージェントに実行させる場合は、techo5-muse リポジトリの実行手順書（コマンド・期待される出力・停止条件をまとめたもの）を参照してください: https://github.com/musegurashi/techo5-muse/blob/main/docs/install-agent-guide.md
+
 ## STEP 1：アンロック
 
 アンロックには firebreak（bboe/firebreak、PyPI で配布）を使います。XDA で配布されている amonet-rook の一式を内包したツールで、アカウント登録なしに入手できます。
