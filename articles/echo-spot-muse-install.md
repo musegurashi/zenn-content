@@ -3,7 +3,7 @@ title: "Echo Spot（2017年製）に Linux を入れて、自分の Muse が住�
 emoji: "🐧"
 type: "tech"
 topics: ["echospot", "linux", "muse", "techo5", "スマートスピーカー"]
-published: false
+published: true
 ---
 
 
